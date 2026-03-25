@@ -1,0 +1,26 @@
+[
+    {
+        "questions": [
+            {
+                "question_text": "Q1. What is Machine Learning? (5 marks)",
+                "marks": "5"
+            },
+            {
+                "question_text": "Q2. Explain the difference between supervised and unsupervised leaming. (10 marks)",
+                "marks": "10"
+            },
+            {
+                "question_text": "Q3. What is overfitting? How can it be prevented? (8 marks)",
+                "marks": "8"
+            },
+            {
+                "question_text": "Q4. Define precision and recall with examples. (7 marks)",
+                "marks": "7"
+            },
+            {
+                "question_text": "Q5. Explain K-Means clustering algorithm. (10 marks)",
+                "marks": "10"
+            }
+        ]
+    }
+]
